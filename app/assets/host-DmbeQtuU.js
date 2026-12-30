@@ -1,0 +1,1 @@
+import{h as e,l as t}from"./host-DKgGt3mU.js";t();export{e as tell};
