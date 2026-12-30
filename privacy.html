@@ -3,10 +3,10 @@
 <title>Privacy policy · Parsel</title><link rel="stylesheet" href="style.css"><link rel="icon" href="icon.svg"></head>
 <body>
 <header><img src="icon.svg" alt=""><h1>Privacy policy</h1></header>
-<p><em>Last updated: 26 December 2026</em></p>
-<p>This policy explains how Parsel (“the app”) handles your information, including data from your Google account. It covers the app on Mac, Windows and Android.</p>
+<p><em>Last updated: 30 December 2026</em></p>
+<p>This policy explains how Parsel (“the app”) handles your information, including data from your Google account. It covers the app on Mac, Windows and Android, and the version that runs in a web browser. Where the browser version differs, <a href="#browser">Parsel in a browser</a> says how.</p>
 <h2>Summary</h2>
-<p>The app runs on your own devices. It has no server of its own, does not collect analytics, crash reports or telemetry, and does not sell your data. Your files go only to Google, for the Drive files you add, to people you choose to share a Drive file with, and directly to devices you choose on your local network.</p>
+<p>The app runs on your own devices. It has no server of its own, does not collect analytics, crash reports or telemetry, and does not sell your data. Your files go only to Google, for the Drive files you add, to people you choose to share a Drive file with, directly to devices you choose on your local network, and, in the browser version, directly to people you give an invite link to.</p>
 <h2>Data from your Google account</h2>
 <p>When you sign in with Google, the app requests these permissions:</p>
 <ul>
@@ -44,6 +44,13 @@
 <li><strong>Casting</strong> sends the picture and sound straight to a TV or screen on your own network. No account or internet service is involved. Pairing keys for TVs are kept encrypted on your device.</li>
 <li>The list of allowed phones, devices and TVs is kept encrypted on your device. Allowed phones can be removed in the app at any time.</li>
 </ul>
+<h2 id="browser">Parsel in a browser</h2>
+<p>The browser version runs entirely on your device, in the page. GitHub Pages, which delivers the page, sees your IP address as any website does, under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>. Your files are never sent to it.</p>
+<ul>
+<li><strong>Storage.</strong> Your files, settings and any Google sign-in are kept in your browser's own storage for this site. Clearing the site's data deletes them. The key for secure files is kept there too, because a page can't use the system's secure storage.</li>
+<li><strong>Collaborate</strong> uses an invite link instead of your local network. Anyone who has the link can join, see the file and edit it until you end the session or remove them. The file goes directly between the browsers, encrypted, over the internet or your network, and never through a server.</li>
+<li><strong>Finding each other.</strong> While you have an invite link open, or are joining with one, the browsers find each other through public relay servers run by independent operators (Nostr relays). The relays see your IP address and encrypted messages. They can't read the messages, and don't get the link, your name or the file. To set up the direct connection, the browsers also contact public STUN servers run by Cloudflare and Google, which see your IP address, and the people in the session can see each other's IP addresses.</li>
+</ul>
 <h2>Other internet connections</h2>
 <ul>
 <li>To check whether you're online, the app occasionally contacts <code>google.com</code> without sending any of your data.</li>
@@ -51,7 +58,7 @@
 <li>“Search the web” in the right-click menu opens your browser with a Google search for the text you chose.</li>
 </ul>
 <h2>Sharing</h2>
-<p>The app sends your data to Google's APIs, over encrypted HTTPS connections, and directly to the devices you choose, as described above. It shares a file with other people only when you ask it to: through Google Drive's sharing, by sending it to a device, or by inviting a device to collaborate. It does not share your data with anyone else.</p>
+<p>The app sends your data to Google's APIs, over encrypted HTTPS connections, and directly to the devices you choose, as described above. It shares a file with other people only when you ask it to: through Google Drive's sharing, by sending it to a device, or by inviting a device or person to collaborate. It does not share your data with anyone else.</p>
 <h2>Removing your data</h2>
 <ul>
 <li>Remove an account in the app to revoke its access with Google and delete its tokens and offline copies from your device.</li>
