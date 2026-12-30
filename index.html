@@ -1,5 +1,10 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+// An invite link to a Collaborate session is this address with a code after the #. The browser version, in app/, opens it.
+function join() { if (/^#[0-9a-z-]{10,13}$/i.test(location.hash) || /^#join=/.test(location.hash)) { document.documentElement.hidden = true; location.replace('app/' + location.hash); } }
+addEventListener('hashchange', join); join();
+</script>
 <title>Parsel</title><link rel="stylesheet" href="style.css"><link rel="icon" href="icon.svg"></head>
 <body>
 <header><img src="icon.svg" alt=""><h1>Parsel</h1></header>
