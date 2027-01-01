@@ -1,9 +1,11 @@
-# Parsel
+# Parsel is now Polifoli
+
+The app has a new name and a new home: https://polifoli.com/. What’s left here sends people there, and brings along files that were kept in the browser version at the old address.
 
 Parsel is an app for documents, PDFs, spreadsheets and presentations, for Mac, Windows and Android. It works fully offline, keeps files on your device as ordinary Word, Excel, PowerPoint and PDF files, and can open and save the Google Drive files you choose to add to it.
 
-- **Website:** https://sproinkiedoink.github.io/parsel/
-- **Privacy policy:** https://sproinkiedoink.github.io/parsel/privacy.html
+- **Website:** https://polifoli.com/
+- **Privacy policy:** https://polifoli.com/privacy.html
 
 ## Its four parts
 
@@ -25,7 +27,7 @@ Parsel is an app for documents, PDFs, spreadsheets and presentations, for Mac, W
 
 ## Google account access
 
-Parsel asks for the `openid`, `email`, `profile` and `https://www.googleapis.com/auth/drive.file` scopes. `drive.file` gives it access only to files the person picks in Google's file picker or creates in Parsel, never the rest of their Drive. It has no server of its own and collects no analytics; see the [privacy policy](https://sproinkiedoink.github.io/parsel/privacy.html) for everything it does with your data.
+Parsel asks for the `openid`, `email`, `profile` and `https://www.googleapis.com/auth/drive.file` scopes. `drive.file` gives it access only to files the person picks in Google's file picker or creates in Parsel, never the rest of their Drive. It has no server of its own and collects no analytics; see the [privacy policy](https://polifoli.com/privacy.html) for everything it does with your data.
 
 ## This repository
 
